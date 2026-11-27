@@ -1,19 +1,19 @@
 class ProjectCanon < Formula
   desc "The project-canon binary — conformance verbs plus binary-owned distribution of the AI-first CLI canon and companion cli-canon skill."
   homepage "https://github.com/jarimustonen/project-canon"
-  version "0.9.4"
+  version "0.10.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/jarimustonen/project-canon/releases/download/v0.9.4/project-canon-cli-aarch64-apple-darwin.tar.xz"
-    sha256 "003f43f17bf409138c9fe6cb563cf1d1235ee94564fb69de10b14ee7bbd0e0f8"
+    url "https://github.com/jarimustonen/project-canon/releases/download/v0.10.0/project-canon-cli-aarch64-apple-darwin.tar.xz"
+    sha256 "4d2e63e4add1384035ddb9f265752dc0d6f29e0d557a1390fe4d91803800ed07"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/jarimustonen/project-canon/releases/download/v0.9.4/project-canon-cli-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "b50d4a53e02ad4b16d2b8f944d80e4dbacbc5a6e275822f1bcb3ac6fcdb2a436"
+      url "https://github.com/jarimustonen/project-canon/releases/download/v0.10.0/project-canon-cli-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "65bc15a1010c45878ea5d6c6b6409796f816f7455dde409611f9d08708a98278"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/jarimustonen/project-canon/releases/download/v0.9.4/project-canon-cli-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "b967422a3161b3dd6201900375ed8e4b0ab828f7e14c11a5f731b98e0fae8396"
+      url "https://github.com/jarimustonen/project-canon/releases/download/v0.10.0/project-canon-cli-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "d4f04451254890cad9fce561c2f8e8de5ba1da55aa7b5113aa9b002ba7c7018e"
     end
   end
   license "MIT"
